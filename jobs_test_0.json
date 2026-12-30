@@ -1,0 +1,1 @@
+[{"name": "prop", "cfg": {"kind": "mpc", "S": 1, "lam": 0.15, "floor": 0.7, "cvar": 0, "fcs": "cal", "pw": 1.0, "kappa": 0.0}}, {"name": "dmpc", "cfg": {"kind": "mpc", "S": 1, "lam": 0.15, "floor": 0, "cvar": 0, "fcs": "gbm", "pw": 0.1, "kappa": 0.0}}, {"name": "dmpc_alt", "cfg": {"kind": "mpc", "S": 1, "lam": 0.15, "floor": 0, "cvar": 0, "fcs": "gbm", "pw": 0.3, "ql": 0}}]

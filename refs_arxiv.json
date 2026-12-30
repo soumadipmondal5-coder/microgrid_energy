@@ -1,0 +1,240 @@
+{
+ "total": 12,
+ "papers": [
+  {
+   "id": "2412.10851v1",
+   "title": "Economic MPC with an Online Reference Trajectory for Battery Scheduling Considering Demand Charge Management",
+   "authors": [
+    "Cristian Cortes-Aguirre",
+    "Yi-An Chen",
+    "Avik Ghosh",
+    "Jan Kleissl",
+    "Adil Khurram"
+   ],
+   "published": "2024-12-14T14:50:06Z",
+   "updated": "2024-12-14T14:50:06Z",
+   "summary": "Monthly demand charges form a significant portion of the electric bill for microgrids with variable renewable energy generation. A battery energy storage system (BESS) is commonly used to manage these demand charges. Economic model predictive control (EMPC) with a reference trajectory can be used to dispatch the BESS to optimize the microgrid operating cost. Since demand charges are incurred monthly, EMPC requires a full-month reference trajectory for asymptotic stability guarantees that result in optimal operating costs. However, a full-month reference trajectory is unrealistic from a renewable generation forecast perspective. Therefore, to construct a practical EMPC with a reference trajectory, an EMPC formulation considering both non-coincident demand and on-peak demand charges is designed in this work for 24 to 48 h prediction horizons. The corresponding reference trajectory is computed at each EMPC step by solving an optimal control problem over 24 to 48 h reference (trajectory) horizon. Furthermore, BESS state of charge regulation constraints are incorporated to guarantee the BESS energy level in the long term. Multiple reference and prediction horizon lengths are compared for both shrinking and rolling horizons with real-world data. The proposed EMPC with 48 h rolling reference and prediction horizons outperforms the traditional EMPC benchmark with a 2% reduction in the annual cost, proving its economic benefits.",
+   "comment": "13 pages, 6 figures, 2 tables, Submitted to IEEE Transactions on Smart Grid",
+   "journal_ref": null,
+   "doi": null,
+   "categories": [
+    "eess.SY"
+   ]
+  },
+  {
+   "id": "2202.07282v1",
+   "title": "Adaptive Conformal Predictions for Time Series",
+   "authors": [
+    "Margaux Zaffran",
+    "Aymeric Dieuleveut",
+    "Olivier F\u00e9ron",
+    "Yannig Goude",
+    "Julie Josse"
+   ],
+   "published": "2022-02-15T09:57:01Z",
+   "updated": "2022-02-15T09:57:01Z",
+   "summary": "Uncertainty quantification of predictive models is crucial in decision-making problems. Conformal prediction is a general and theoretically sound answer. However, it requires exchangeable data, excluding time series. While recent works tackled this issue, we argue that Adaptive Conformal Inference (ACI, Gibbs and Cand{\u00e8}s, 2021), developed for distribution-shift time series, is a good procedure for time series with general dependency. We theoretically analyse the impact of the learning rate on its efficiency in the exchangeable and auto-regressive case. We propose a parameter-free method, AgACI, that adaptively builds upon ACI based on online expert aggregation. We lead extensive fair simulations against competing methods that advocate for ACI's use in time series. We conduct a real case study: electricity price forecasting. The proposed aggregation algorithm provides efficient prediction intervals for day-ahead forecasting. All the code and data to reproduce the experiments is made available.",
+   "comment": null,
+   "journal_ref": null,
+   "doi": null,
+   "categories": [
+    "stat.ML",
+    "cs.LG"
+   ]
+  },
+  {
+   "id": "2607.18903v4",
+   "title": "Operational Value of Multi-Horizon Load Forecasts for Energy Management in a Hydrogen-Enabled Community Microgrid",
+   "authors": [
+    "Mohamed Atef",
+    "Sanath Alahakoon",
+    "Umme Mumtahina",
+    "Peter Wolfs",
+    "Tamer Khatib",
+    "Moslem Uddin"
+   ],
+   "published": "2026-07-21T09:42:46Z",
+   "updated": "2026-07-31T14:03:47Z",
+   "summary": "Hydrogen-enabled community microgrids can improve renewable energy use and local resilience, but their operation is complicated by uncertain residential demand, variable renewable generation, dynamic electricity prices, and coupled battery and hydrogen storage. This paper evaluates the operational value of multi-horizon community load forecasts when incorporated into a previously developed proximal policy optimization (PPO) energy management system for a 1,000-household residential microgrid in Rockhampton, Australia. Forecast accuracy is mixed. The 1-hour horizon achieves an RMSE of 239.32 kW and an R-squared value of 0.201, while the 6-hour and 12-hour horizons produce negative R-squared values. The 24-hour forecast achieves an RMSE of 249.79 kW, a MAPE of 62.52 percent, and an R-squared value of 0.126. In the reported single-seed PPO experiment, the forecast-enriched controller achieves a final reward 8.3 percent higher than the non-predictive controller. Annual savings increase from AUD 2,439.86 to AUD 2,765.83, representing an additional AUD 325.97 or 13.4 percent relative to the non-predictive savings. Grid imports decrease to 58,147.49 kWh. These results provide proof-of-concept evidence rather than multi-seed validation.",
+   "comment": null,
+   "journal_ref": null,
+   "doi": null,
+   "categories": [
+    "eess.SY"
+   ]
+  },
+  {
+   "id": "2307.16895v1",
+   "title": "Conformal PID Control for Time Series Prediction",
+   "authors": [
+    "Anastasios N. Angelopoulos",
+    "Emmanuel J. Candes",
+    "Ryan J. Tibshirani"
+   ],
+   "published": "2023-07-31T17:59:16Z",
+   "updated": "2023-07-31T17:59:16Z",
+   "summary": "We study the problem of uncertainty quantification for time series prediction, with the goal of providing easy-to-use algorithms with formal guarantees. The algorithms we present build upon ideas from conformal prediction and control theory, are able to prospectively model conformal scores in an online setting, and adapt to the presence of systematic errors due to seasonality, trends, and general distribution shifts. Our theory both simplifies and strengthens existing analyses in online conformal prediction. Experiments on 4-week-ahead forecasting of statewide COVID-19 death counts in the U.S. show an improvement in coverage over the ensemble forecaster used in official CDC communications. We also run experiments on predicting electricity demand, market returns, and temperature using autoregressive, Theta, Prophet, and Transformer models. We provide an extendable codebase for testing our methods and for the integration of new algorithms, data sets, and forecasting rules.",
+   "comment": "Code available at https://github.com/aangelopoulos/conformal-time-series",
+   "journal_ref": null,
+   "doi": null,
+   "categories": [
+    "cs.LG",
+    "eess.SY",
+    "stat.ME",
+    "stat.ML"
+   ]
+  },
+  {
+   "id": "2512.12755v2",
+   "title": "An End-to-End Approach for Microgrid Probabilistic Forecasting and Robust Operation via Decision-focused Learning",
+   "authors": [
+    "Tingwei Cao",
+    "Yan Xu"
+   ],
+   "published": "2025-12-14T16:36:04Z",
+   "updated": "2026-02-03T14:55:29Z",
+   "summary": "High penetration of renewable energy sources (RES) introduces significant uncertainty and intermittency into microgrid operations, posing challenges to economic and reliable scheduling. To address this, this paper proposes an end-to-end decision-focused framework that jointly optimizes probabilistic forecasting and robust operation for microgrids. A multilayer encoder-decoder (MED) probabilistic forecasting model is integrated with a two-stage robust optimization (TSRO) model involving direct load control (DLC) through a differentiable decision pathway, enabling gradient-based feedback from operational outcomes to improve forecasting performance. Unlike conventional sequential approaches, the proposed method aligns forecasting accuracy with operational objectives by directly minimizing decision regret via a surrogate smart predict-then-optimize (SPO) loss function. This integration ensures that probabilistic forecasts are optimized for downstream decisions, enhancing both economic efficiency and robustness. Case studies on modified IEEE 33-bus and 69-bus systems demonstrate that the proposed framework achieves superior forecasting accuracy and operational performance, reducing total and net operation costs by up to 18% compared with conventional forecasting and optimization combinations. The results verify the effectiveness and scalability of the end-to-end decision-focused approach for resilient and cost-efficient microgrid management under uncertainty.",
+   "comment": "10 pages",
+   "journal_ref": null,
+   "doi": null,
+   "categories": [
+    "eess.SY",
+    "cs.LG"
+   ]
+  },
+  {
+   "id": "2509.03666v1",
+   "title": "AutoGrid AI: Deep Reinforcement Learning Framework for Autonomous Microgrid Management",
+   "authors": [
+    "Kenny Guo",
+    "Nicholas Eckhert",
+    "Krish Chhajer",
+    "Luthira Abeykoon",
+    "Lorne Schell"
+   ],
+   "published": "2025-09-03T19:30:44Z",
+   "updated": "2025-09-03T19:30:44Z",
+   "summary": "We present a deep reinforcement learning-based framework for autonomous microgrid management. tailored for remote communities. Using deep reinforcement learning and time-series forecasting models, we optimize microgrid energy dispatch strategies to minimize costs and maximize the utilization of renewable energy sources such as solar and wind. Our approach integrates the transformer architecture for forecasting of renewable generation and a proximal-policy optimization (PPO) agent to make decisions in a simulated environment. Our experimental results demonstrate significant improvements in both energy efficiency and operational resilience when compared to traditional rule-based methods. This work contributes to advancing smart-grid technologies in pursuit of zero-carbon energy systems. We finally provide an open-source framework for simulating several microgrid environments.",
+   "comment": "IEEE (International Conference on Smart Energy Grid Engineering (SEGE)) 2025, 6 pages",
+   "journal_ref": null,
+   "doi": null,
+   "categories": [
+    "cs.LG"
+   ]
+  },
+  {
+   "id": "2409.03942v1",
+   "title": "Maximizing On-Bill Savings through Battery Management Optimization",
+   "authors": [
+    "Rene Carmona",
+    "Xinshuo Yang",
+    "Siddharth Bhela",
+    "Claire Zeng"
+   ],
+   "published": "2024-09-05T23:36:59Z",
+   "updated": "2024-09-05T23:36:59Z",
+   "summary": "In many power grids, a large portion of the energy costs for commercial and industrial consumers are set with reference to the coincident peak load, the demand during the maximum system-wide peak, and their own maximum peak load, the non-coincident peak load. Coincident-peak based charges reflect the allocation of infrastructure updates to end-users for increased capacity, the amount the grid can handle, and for improvement of the transmission, the ability to transport energy across the network. Demand charges penalize the stress on the grid caused by each consumer's peak demand. Microgrids with a local generator, controllable loads, and/or a battery technology have the flexibility to cut their peak load contributions and thereby significantly reduce these charges. This paper investigates the optimal planning of microgrid technology for electricity bill reduction. The specificity of our approach is the leveraging of a scenario generator engine to incorporate probability estimates of coincident peaks and non-coincident peaks into the optimization problem.",
+   "comment": "16 pages, 7 figures, 3 tables",
+   "journal_ref": null,
+   "doi": null,
+   "categories": [
+    "math.OC"
+   ]
+  },
+  {
+   "id": "2405.15359v1",
+   "title": "Adaptive probabilistic forecasting of French electricity spot prices",
+   "authors": [
+    "Gr\u00e9goire Dutot",
+    "Margaux Zaffran",
+    "Olivier F\u00e9ron",
+    "Yannig Goude"
+   ],
+   "published": "2024-05-24T08:51:22Z",
+   "updated": "2024-05-24T08:51:22Z",
+   "summary": "Electricity price forecasting (EPF) plays a major role for electricity companies as a fundamental entry for trading decisions or energy management operations. As electricity can not be stored, electricity prices are highly volatile which make EPF a particularly difficult task. This is all the more true when dramatic fortuitous events disrupt the markets. Trading and more generally energy management decisions require risk management tools which are based on probabilistic EPF (PEPF). In this challenging context, we argue in favor of the deployment of highly adaptive black-boxes strategies allowing to turn any forecasts into a robust adaptive predictive interval, such as conformal prediction and online aggregation, as a fundamental last layer of any operational pipeline. We propose to investigate a novel data set containing the French electricity spot prices during the turbulent 2020-2021 years, and build a new explanatory feature revealing high predictive power, namely the nuclear availability. Benchmarking state-of-the-art PEPF on this data set highlights the difficulty of choosing a given model, as they all behave very differently in practice, and none of them is reliable. However, we propose an adequate conformalisation, OSSCP-horizon, that improves the performances of PEPF methods, even in the most hazardous period of late 2021. Finally, we emphasize that combining it with online aggregation significantly outperforms any other approaches, and should be the preferred pipeline, as it provides trustworthy probabilistic forecasts.",
+   "comment": null,
+   "journal_ref": null,
+   "doi": null,
+   "categories": [
+    "stat.AP"
+   ]
+  },
+  {
+   "id": "2409.19568v1",
+   "title": "Methods for Mitigating Uncertainty in Real-Time Operations of a Connected Microgrid",
+   "authors": [
+    "Subrat Prasad Panda",
+    "Blaise Genest",
+    "Arvind Easwaran",
+    "R\u00e9my Rigo-Mariani",
+    "PengFeng Lin"
+   ],
+   "published": "2024-09-29T06:10:07Z",
+   "updated": "2024-09-29T06:10:07Z",
+   "summary": "In this paper, we compare the effectiveness of a two-stage control strategy for the energy management system (EMS) of a grid-connected microgrid under uncertain solar irradiance and load demand using a real-world dataset from an island in Southeast Asia (SEA). The first stage computes a day-ahead commitment for power profile exchanged with the main grid, while the second stage focuses on real-time controls to minimize the system operating cost. Given the challenges in accurately forecasting solar irradiance for a long time horizon, scenario-based stochastic programming (SP) is considered for the first stage. For the second stage, as the most recent weather conditions can be used, several methodologies to handle the uncertainties are investigated, including: (1) the rule-based method historically deployed on EMS, (2) model predictive controller (MPC) using either an explicit forecast or scenario-based stochastic forecast, and (3) Deep Reinforcement Learning (DRL) computing its own implicit forecast through a distribution of costs. Performances of these methodologies are compared in terms of precision with a reference control assuming perfect forecast -- i.e. representing the minimal achievable operation cost in theory. Obtained results show that MPC with a stochastic forecast outperforms MPC with a simple deterministic prediction. This suggests that using an explicit forecast, even within a short time window, is challenging. Using weather conditions can, however, be more efficient, as demonstrated by DRL (with implicit forecast), outperforming MPC with stochastic forecast by 1.3\\%.",
+   "comment": "Published in Sustainable Energy, Grids and Networks 2024",
+   "journal_ref": "Sustainable Energy, Grids and Networks, 38, 101334 (2024)",
+   "doi": "10.1016/j.segan.2024.101334",
+   "categories": [
+    "eess.SY"
+   ]
+  },
+  {
+   "id": "2510.03241v3",
+   "title": "Efficient MPC-Based Energy Management System for Secure and Cost-Effective Microgrid Operations",
+   "authors": [
+    "Hanyang He",
+    "John Harlim",
+    "Daning Huang",
+    "Yan Li"
+   ],
+   "published": "2025-09-23T13:29:36Z",
+   "updated": "2026-07-22T02:26:45Z",
+   "summary": "Model predictive control (MPC)-based energy management systems (EMS) are essential for ensuring optimal, secure, and stable operation in microgrids with high penetrations of distributed energy resources. However, due to the high computational cost for the decision-making, the conventional MPC-based EMS typically adopts a simplified integrated-bus power balance model. While this simplification is effective for small networks, large-scale systems require a more detailed branch flow model to account for the increased impact of grid power losses and security constraints. This work proposes an efficient and reliable MPC-based EMS that incorporates power-loss effects and grid-security constraints. %, while adaptively shaping the battery power profile in response to online renewable inputs, achieving reduced operational costs. It enhances system reliability, reduces operational costs, and shows strong potential for online implementation due to its reduced computational effort. Specifically, a second-order cone program (SOCP) branch flow relaxation is integrated into the constraint set, yielding a convex formulation that guarantees globally optimal solutions with high computational efficiency. Owing to the radial topology of the microgrid, this relaxation is practically tight, ensuring equivalence to the original problem. Building on this foundation, an online demand response (DR) module is designed to further reduce the operation cost through peak shaving. To the best of our knowledge, no prior MPC-EMS framework has simultaneously modeled losses and security constraints while coordinating flexible loads within a unified architecture. The developed framework enables secure operation with effective peak shaving and reduced total cost. The effectiveness of the proposed method is validated on 10-bus, 18-bus, and 33-bus systems.",
+   "comment": null,
+   "journal_ref": null,
+   "doi": null,
+   "categories": [
+    "eess.SY"
+   ]
+  },
+  {
+   "id": "2504.00685v2",
+   "title": "Stochastic Model Predictive Control of Charging Energy Hubs with Conformal Prediction",
+   "authors": [
+    "Diego Fern\u00e1ndez-Zapico",
+    "Theo Hofman",
+    "Mauro Salazar"
+   ],
+   "published": "2025-04-01T11:53:03Z",
+   "updated": "2025-08-29T14:51:25Z",
+   "summary": "This paper presents an online energy management system for an energy hub where electric vehicles are charged combining on-site photovoltaic generation and battery energy storage with the power grid, with the objective to decide on the battery (dis)charging to minimize the costs of operation. To this end, we devise a scenario-based stochastic model predictive control (MPC) scheme that leverages probabilistic 24-hour-ahead forecasts of charging load, solar generation and day-ahead electricity prices to achieve a cost-optimal operation of the energy hub. The probabilistic forecasts leverage conformal prediction providing calibrated distribution-free confidence intervals starting from a machine learning model that generates no uncertainty quantification. We showcase our controller by running it over a 280-day evaluation in a closed-loop simulated environment to compare the observed cost of two scenario-based MPCs with two deterministic alternatives: a version with point forecast and a version with perfect forecast. Our results indicate that, compared to the perfect forecast implementation, our proposed scenario-based MPCs are 13% more expensive, and 1% better than their deterministic point-forecast counterpart",
+   "comment": null,
+   "journal_ref": null,
+   "doi": "10.1109/CDC57313.2025.11311970",
+   "categories": [
+    "eess.SY"
+   ]
+  },
+  {
+   "id": "2610.14782v1",
+   "title": "Decision-Focused Learning for Optimal Battery Scheduling Under Load and Photovoltaic Power Uncertainty in Microgrids",
+   "authors": [
+    "Marios Saleptsis",
+    "Antoine Lesage-Landry",
+    "Marco Mussetta",
+    "Sonia Leva"
+   ],
+   "published": "2026-10-10T10:13:27Z",
+   "updated": "2026-10-10T10:13:27Z",
+   "summary": "The increasing penetration of renewable energy sources in microgrids demands accurate day-ahead forecasting to support optimal battery energy storage system (BESS) scheduling. Yet the conventional predict-then-optimize paradigm trains forecasters on statistical accuracy metrics that are agnostic to the asymmetric and time-varying cost impacts of forecast errors. This work proposes a decision-focused learning (DFL) framework that trains gated recurrent unit forecasters for both load demand and photovoltaic generation directly on the downstream operational cost of a two-stage energy management system, where day-ahead BESS commitments are fixed prior to real-time balancing. Gradients are backpropagated from the real-time operational cost through both optimization stages to the forecaster weights via implicit differentiation, enabling the forecasters to internalize the penalty structure of the scheduling problem. The framework is validated on the MG2Lab experimental microgrid testbed at Politecnico di Milano across two operational scenarios of increasing grid constraint and eight forecasting configurations comprising single-source and combined-forecaster settings. Results illustrate that the DFL-trained pipeline reduces operational cost by 3.78% under normal grid conditions and by 30.60% under grid-constrained conditions relative to the accuracy- optimized baseline, while nearly eliminating load shedding events. Notably, the DFL forecasters exhibit higher statistical errors than their accuracy-trained counterparts yet achieve consistently lower operational costs, confirming that forecast accuracy and decision quality do not share a monotonic relationship in constrained microgrid scheduling.",
+   "comment": "20 pages, 13 figures, submitted to Sustainable Energy, Grids and Networks",
+   "journal_ref": null,
+   "doi": null,
+   "categories": [
+    "eess.SY"
+   ]
+  }
+ ]
+}

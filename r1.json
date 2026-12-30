@@ -1,0 +1,1 @@
+[{"name": "HY pw0.05", "cfg": {"pw": 0.05}}, {"name": "HY pw0.1", "cfg": {"pw": 0.1}}, {"name": "TR pw0.05", "fc": "gbm", "cfg": {"pw": 0.05}}, {"name": "TR pw0.1", "fc": "gbm", "cfg": {"pw": 0.1}}, {"name": "HY VF", "cfg": {"vf": 1, "lam": 0}}, {"name": "HY VF sig.5", "cfg": {"vf": 1, "lam": 0, "sig": 0.5}}]

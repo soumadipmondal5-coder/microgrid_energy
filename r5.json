@@ -1,0 +1,1 @@
+[{"name": "SDP h6 rho0.9", "cfg": {"sdp": 6, "rho_e": 0.9}}, {"name": "SDP h6 rho0.97", "cfg": {"sdp": 6, "rho_e": 0.97}}, {"name": "SDP h3 rho0.9", "cfg": {"sdp": 3, "rho_e": 0.9}}, {"name": "SDP h1 rho0.9", "cfg": {"sdp": 1, "rho_e": 0.9}}]

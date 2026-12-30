@@ -1,0 +1,1 @@
+[{"name": "SDPg NR6", "cfg": {"sdp": 6, "rho_e": 0.95, "NR": 6}}, {"name": "SDPg NR6 rho.98 sd1.3 pm.03", "cfg": {"sdp": 6, "rho_e": 0.98, "NR": 6, "sdx": 1.3, "pmin": 0.03}}]

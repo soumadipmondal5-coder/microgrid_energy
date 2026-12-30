@@ -1,0 +1,1 @@
+[{"name": "smpc", "cfg": {"kind": "mpc", "S": 10, "capq": 0.5, "crn": 1, "lam": 0.15, "mu": 1.0, "pw": 0.1, "fcs": "cal", "floor": 0, "cvar": 0}}]
